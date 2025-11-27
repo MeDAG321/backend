@@ -1,0 +1,10 @@
+[
+  {
+    "id": 1,
+    "username": "admin",
+    "password": "$2a$10$8K1p/a0dL3LKzOWR5EY0Oe5X5Y5Y5Y5Y5Y5Y5Y5Y5Y5Y5Y5Y5Y5Y5",
+    "email": "admin@japonbicak.com",
+    "role": "admin",
+    "createdAt": "2024-11-24T19:00:00.000Z"
+  }
+]

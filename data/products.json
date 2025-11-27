@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "Hatsukokoro Hikari SLD Santoku - Şef Bıçağı",
+    "brand": "Hatsukokoro",
+    "category": "santoku",
+    "price": 14990,
+    "image": "images/Hatsukokoro_Hikari_SLD_Santoku_-_Damascus_170mm_1_jpg.webp",
+    "inStock": true,
+    "description": "Profesyonel şef bıçağı, Damascus çelik",
+    "createdAt": "2024-11-24T19:00:00.000Z",
+    "updatedAt": "2024-11-24T19:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "name": "Hatsukokoro Sentan Blue2 Çin Satırı",
+    "brand": "Hatsukokoro",
+    "category": "sef",
+    "price": 12990,
+    "image": "images/Hatsukokoro_Sentan_Blue2_Cin_Satiri_170mm1.webp",
+    "inStock": true,
+    "description": "Blue2 çelik, geleneksel Çin satırı",
+    "createdAt": "2024-11-24T19:00:00.000Z",
+    "updatedAt": "2025-11-25T09:19:35.856Z"
+  },
+  {
+    "id": 3,
+    "name": "Suncraft SG2 Bunka - Mat Migaki",
+    "brand": "Suncraft",
+    "category": "bunka",
+    "price": 15990,
+    "image": "images/Suncraft_SG2_Bunka_-_Mat_Migaki_200mm.webp",
+    "inStock": true,
+    "description": "SG2 çelik, mat migaki kaplama",
+    "createdAt": "2024-11-24T19:00:00.000Z",
+    "updatedAt": "2024-11-24T19:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "name": "Suncraft Bunka Black Damascus",
+    "brand": "Suncraft",
+    "category": "bunka",
+    "price": 16890,
+    "image": "images/SuncraftBunkaBlackDamascus200mm_jpg.webp",
+    "inStock": true,
+    "description": "Siyah Damascus desenli bunka bıçağı",
+    "createdAt": "2024-11-24T19:00:00.000Z",
+    "updatedAt": "2024-11-24T19:00:00.000Z"
+  },
+  {
+    "id": 5,
+    "name": "Hunthink HNT06 Çakı - Kolay Kav",
+    "brand": "Hunthink",
+    "category": "nakiri",
+    "price": 9990,
+    "image": "images/hunthink-hnt06-caki-kolayav-1_min.webp",
+    "inStock": true,
+    "description": "Pratik kullanım için çakı",
+    "createdAt": "2024-11-24T19:00:00.000Z",
+    "updatedAt": "2024-11-24T19:00:00.000Z"
+  },
+  {
+    "id": 6,
+    "name": "Hunthink HNT9 Çakı - Kolay Kav",
+    "brand": "Hunthink",
+    "category": "gyuto",
+    "price": 10890,
+    "image": "images/hunthink-hnt9-caki-kolayav-1_min.webp",
+    "inStock": true,
+    "description": "Gyuto tarzı çakı",
+    "createdAt": "2024-11-24T19:00:00.000Z",
+    "updatedAt": "2024-11-24T19:00:00.000Z"
+  },
+  {
+    "id": 7,
+    "name": "Berfa Kartal Desenli Kamp Cep Çakısı",
+    "brand": "Berfa",
+    "category": "nakiri",
+    "price": 18700,
+    "image": "images/berfa-kartal-desenli-kamp-cep-cakisi-bf-139_min.webp",
+    "inStock": false,
+    "description": "Kartal desenli özel kamp çakısı",
+    "createdAt": "2024-11-24T19:00:00.000Z",
+    "updatedAt": "2024-11-24T19:00:00.000Z"
+  },
+  {
+    "id": 8,
+    "name": "çakı",
+    "brand": "sürmene",
+    "category": "sef",
+    "price": 3500,
+    "image": "uploads/product-1764020321158-214776202.jpeg",
+    "inStock": true,
+    "description": "klasik çakı",
+    "createdAt": "2025-11-24T21:38:41.169Z",
+    "updatedAt": "2025-11-24T22:59:16.954Z"
+  },
+  {
+    "id": 9,
+    "name": "keskin çakı",
+    "brand": "sivas kemik",
+    "category": "sivas",
+    "price": 3200,
+    "image": "uploads/product-1764238105663-648949284.jpeg",
+    "inStock": true,
+    "description": "keskin sivas kemik çakı",
+    "createdAt": "2025-11-27T10:08:25.677Z",
+    "updatedAt": "2025-11-27T10:08:25.677Z"
+  }
+]
